@@ -1,4 +1,4 @@
-                                  # **LISTE DES TWITTERS DE LA PROMO**
+                                  **LISTE DES TWITTERS DE LA PROMO**
 
 * https://twitter.com/Ant_Gonz14
 * https://twitter.com/dev_amandine
